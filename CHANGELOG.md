@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### 1.0.2 (2026-12-03)
+
+
+### Bug Fixes
+
+* resolve once in-flight handlers finish after the stream ends ([#11](https://github.com/Kikobeats/each-stream/issues/11)) ([05155d6](https://github.com/Kikobeats/each-stream/commit/05155d6f0e596d398d948d65fb4d1cd10c59a5f7))
+
 ### 1.0.8 (2025-11-21)
 
 ### 1.0.7 (2025-10-14)
