@@ -9,7 +9,7 @@ const each = (
     let slots = concurrency
 
     const shouldResolve = () => {
-      return !stream.isPaused() && slots === concurrency
+      return slots === concurrency
         ? resolve()
         : setTimeout(shouldResolve, waiting)
     }
